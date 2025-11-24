@@ -7,7 +7,7 @@ const teamMembers = [
   {
     name: 'João Victor Semente Dias',
     rm: 'RM562065',
-    turma: '1TDSPX',
+    turma: '1TDSPY',
     avatar: '👨‍💻',
     photo: joaoVictorPhoto,
     github: 'https://github.com/JotaDiasDevs',
@@ -16,7 +16,7 @@ const teamMembers = [
   {
     name: 'Rodrigo Tiezzi',
     rm: 'RM562975',
-    turma: '1TDSPX',
+    turma: '1TDSPY',
     avatar: '👨‍💼',
     photo: rodrigoTiezziPhoto,
     github: 'https://github.com/rodrigotiezzi',
@@ -25,7 +25,7 @@ const teamMembers = [
   {
     name: 'Christian de Souza Freitas',
     rm: 'RM566098',
-    turma: '1TDSPX',
+    turma: '1TDSPY',
     avatar: '👨‍🔬',
     photo: christianFreitasPhoto,
     github: 'https://github.com/ChrisDeSousaFreitas',
